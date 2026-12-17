@@ -1,0 +1,30 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+:root {
+  --cl-bg-canvas: #f1f5f9;
+  --cl-bg-surface: #ffffff;
+  --cl-bg-asphalt: #1e293b;
+  --cl-bg-asphalt-deep: #0f172a;
+  --cl-accent-amber: #f59e0b;
+}
+
+body {
+  font-family: "DM Sans", system-ui, -apple-system, sans-serif;
+  background-color: var(--cl-bg-canvas);
+  color: #0f172a;
+}
+
+/* Subtle road-marking dashed stripe utility */
+.road-stripe-bg {
+  background-image: repeating-linear-gradient(
+    90deg,
+    transparent,
+    transparent 16px,
+    rgba(248, 250, 252, 0.25) 16px,
+    rgba(248, 250, 252, 0.25) 32px
+  );
+  background-size: 48px 3px;
+  background-repeat: repeat-x;
+  background-position: bottom;
+}

@@ -1,0 +1,26 @@
+# Python & Virtual Environment
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Node & Frontend Build
+node_modules/
+frontend/dist/
+frontend/tsconfig.tsbuildinfo
+
+# Local Environment & Secrets
+.env
+backend/.env
+frontend/.env.local
+
+# Local Database & Runtime Uploads
+*.db
+*.sqlite
+*.sqlite3
+backend/uploads/
+
+# Vercel & IDE
+.vercel/
+.DS_Store
+Thumbs.db
